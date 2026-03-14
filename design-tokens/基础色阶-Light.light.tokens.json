@@ -1,0 +1,826 @@
+{
+  "brand": {
+    "--semi-brand-0": {
+      "$type": "color",
+      "$value": "#eef2fd"
+    },
+    "--semi-brand-1": {
+      "$type": "color",
+      "$value": "#d3ddfb"
+    },
+    "--semi-brand-2": {
+      "$type": "color",
+      "$value": "#a9baf7"
+    },
+    "--semi-brand-3": {
+      "$type": "color",
+      "$value": "#8097f3"
+    },
+    "--semi-brand-4": {
+      "$type": "color",
+      "$value": "#5873ef"
+    },
+    "--semi-brand-5": {
+      "$type": "color",
+      "$value": "#3250eb"
+    },
+    "--semi-brand-6": {
+      "$type": "color",
+      "$value": "#243cc7"
+    },
+    "--semi-brand-7": {
+      "$type": "color",
+      "$value": "#192ba4"
+    },
+    "--semi-brand-8": {
+      "$type": "color",
+      "$value": "#101c80"
+    },
+    "--semi-brand-9": {
+      "$type": "color",
+      "$value": "#09115c"
+    },
+    "--semi-color-brand-turquoise": {
+      "$type": "color",
+      "$value": "#06c4f4"
+    },
+    "--semi-color-brand-ribbon": {
+      "$type": "color",
+      "$value": "#0046fe"
+    },
+    "--semi-color-brand-cornflower": {
+      "$type": "color",
+      "$value": "#6f5ff4"
+    }
+  },
+  "cornflower": {
+    "--semi-cornflower-0": {
+      "$type": "color",
+      "$value": "#f4f3fe"
+    },
+    "--semi-cornflower-1": {
+      "$type": "color",
+      "$value": "#dfdefd"
+    },
+    "--semi-cornflower-2": {
+      "$type": "color",
+      "$value": "#c1bdfb"
+    },
+    "--semi-cornflower-3": {
+      "$type": "color",
+      "$value": "#a49df8"
+    },
+    "--semi-cornflower-4": {
+      "$type": "color",
+      "$value": "#897ef6"
+    },
+    "--semi-cornflower-5": {
+      "$type": "color",
+      "$value": "#6f5ff4"
+    },
+    "--semi-cornflower-6": {
+      "$type": "color",
+      "$value": "#5b4bd0"
+    },
+    "--semi-cornflower-7": {
+      "$type": "color",
+      "$value": "#4939ad"
+    },
+    "--semi-cornflower-8": {
+      "$type": "color",
+      "$value": "#382989"
+    },
+    "--semi-cornflower-9": {
+      "$type": "color",
+      "$value": "#281b65"
+    }
+  },
+  "amber": {
+    "--semi-amber-0": {
+      "$type": "color",
+      "$value": "#fbf4df",
+      "$description": "#FBF4DF"
+    },
+    "--semi-amber-1": {
+      "$type": "color",
+      "$value": "#faedc2",
+      "$description": "#FAEDC2"
+    },
+    "--semi-amber-2": {
+      "$type": "color",
+      "$value": "#ffe385",
+      "$description": "#FFE385"
+    },
+    "--semi-amber-3": {
+      "$type": "color",
+      "$value": "#ffc60a",
+      "$description": "#FFC60A"
+    },
+    "--semi-amber-4": {
+      "$type": "color",
+      "$value": "#dba700",
+      "$description": "#DBA700"
+    },
+    "--semi-amber-5": {
+      "$type": "color",
+      "$value": "#b28900",
+      "$description": "#B28900"
+    },
+    "--semi-amber-6": {
+      "$type": "color",
+      "$value": "#947100",
+      "$description": "#947100"
+    },
+    "--semi-amber-7": {
+      "$type": "color",
+      "$value": "#806100",
+      "$description": "#806100"
+    },
+    "--semi-amber-8": {
+      "$type": "color",
+      "$value": "#664f05",
+      "$description": "#664F05"
+    },
+    "--semi-amber-9": {
+      "$type": "color",
+      "$value": "#493903",
+      "$description": "#493903"
+    }
+  },
+  "blue": {
+    "--semi-blue-0": {
+      "$type": "color",
+      "$value": "#f0f4ff",
+      "$description": "用在了视图的搜索结果命中上"
+    },
+    "--semi-blue-1": {
+      "$type": "color",
+      "$value": "#e0e9ff",
+      "$description": "#E0E9FF"
+    },
+    "--semi-blue-2": {
+      "$type": "color",
+      "$value": "#c2d4ff",
+      "$description": "#C2D4FF"
+    },
+    "--semi-blue-3": {
+      "$type": "color",
+      "$value": "#94b4ff",
+      "$description": "#94B4FF"
+    },
+    "--semi-blue-4": {
+      "$type": "color",
+      "$value": "#7aa2ff",
+      "$description": "#7AA2FF"
+    },
+    "--semi-blue-5": {
+      "$type": "color",
+      "$value": "#5789ff",
+      "$description": "#5789FF"
+    },
+    "--semi-blue-6": {
+      "$type": "color",
+      "$value": "#336df4",
+      "$description": "#336DF4"
+    },
+    "--semi-blue-7": {
+      "$type": "color",
+      "$value": "#1456f0",
+      "$description": "#1456F0"
+    },
+    "--semi-blue-8": {
+      "$type": "color",
+      "$value": "#0442d2",
+      "$description": "#0442D2"
+    },
+    "--semi-blue-9": {
+      "$type": "color",
+      "$value": "#002f9e",
+      "$description": "#002F9E"
+    }
+  },
+  "cyan": {
+    "--semi-cyan-0": {
+      "$type": "color",
+      "$value": "#e2f8f5",
+      "$description": "#E2F8F5"
+    },
+    "--semi-cyan-1": {
+      "$type": "color",
+      "$value": "#c4f2ec",
+      "$description": "#C4F2EC"
+    },
+    "--semi-cyan-2": {
+      "$type": "color",
+      "$value": "#64e8d6",
+      "$description": "#64E8D6"
+    },
+    "--semi-cyan-3": {
+      "$type": "color",
+      "$value": "#03ceb2",
+      "$description": "#03CEB2"
+    },
+    "--semi-cyan-4": {
+      "$type": "color",
+      "$value": "#00b89f",
+      "$description": "#00B89F"
+    },
+    "--semi-cyan-5": {
+      "$type": "color",
+      "$value": "#02a28c",
+      "$description": "#02A28C"
+    },
+    "--semi-cyan-6": {
+      "$type": "color",
+      "$value": "#198576",
+      "$description": "#198576"
+    },
+    "--semi-cyan-7": {
+      "$type": "color",
+      "$value": "#077365",
+      "$description": "#077365"
+    },
+    "--semi-cyan-8": {
+      "$type": "color",
+      "$value": "#045d51",
+      "$description": "#045D51"
+    },
+    "--semi-cyan-9": {
+      "$type": "color",
+      "$value": "#03443b",
+      "$description": "#03443B"
+    }
+  },
+  "green": {
+    "--semi-green-0": {
+      "$type": "color",
+      "$value": "#e4fae1",
+      "$description": "#E4FAE1"
+    },
+    "--semi-green-1": {
+      "$type": "color",
+      "$value": "#cbf5c6",
+      "$description": "#CBF5C6"
+    },
+    "--semi-green-2": {
+      "$type": "color",
+      "$value": "#99e490",
+      "$description": "#99E490"
+    },
+    "--semi-green-3": {
+      "$type": "color",
+      "$value": "#45d036",
+      "$description": "#45D036"
+    },
+    "--semi-green-4": {
+      "$type": "color",
+      "$value": "#3dbc2f",
+      "$description": "#3DBC2F"
+    },
+    "--semi-green-5": {
+      "$type": "color",
+      "$value": "#1ba70c",
+      "$description": "#1BA70C"
+    },
+    "--semi-green-6": {
+      "$type": "color",
+      "$value": "#0e8a00",
+      "$description": "#0E8A00"
+    },
+    "--semi-green-7": {
+      "$type": "color",
+      "$value": "#0f7703",
+      "$description": "#0F7703"
+    },
+    "--semi-green-8": {
+      "$type": "color",
+      "$value": "#186010",
+      "$description": "#186010"
+    },
+    "--semi-green-9": {
+      "$type": "color",
+      "$value": "#174511",
+      "$description": "#174511"
+    }
+  },
+  "grey": {
+    "--semi-grey-0": {
+      "$type": "color",
+      "$value": "#eff0f1",
+      "$description": "#EFF0F1"
+    },
+    "--semi-grey-1": {
+      "$type": "color",
+      "$value": "#dee0e3",
+      "$description": "#DEE0E3"
+    },
+    "--semi-grey-2": {
+      "$type": "color",
+      "$value": "#d0d3d6",
+      "$description": "#D0D3D6"
+    },
+    "--semi-grey-3": {
+      "$type": "color",
+      "$value": "#bbbfc4",
+      "$description": "#BBBFC4"
+    },
+    "--semi-grey-4": {
+      "$type": "color",
+      "$value": "#8f959e",
+      "$description": "#8F959E"
+    },
+    "--semi-grey-5": {
+      "$type": "color",
+      "$value": "#646a73",
+      "$description": "#646A73"
+    },
+    "--semi-grey-6": {
+      "$type": "color",
+      "$value": "#51565d",
+      "$description": "#51565D"
+    },
+    "--semi-grey-7": {
+      "$type": "color",
+      "$value": "#373c43",
+      "$description": "#373C43"
+    },
+    "--semi-grey-8": {
+      "$type": "color",
+      "$value": "#2b2f36",
+      "$description": "#2B2F36"
+    },
+    "--semi-grey-9": {
+      "$type": "color",
+      "$value": "#1f2329",
+      "$description": "#1F2329"
+    }
+  },
+  "indigo": {
+    "--semi-indigo-0": {
+      "$type": "color",
+      "$value": "#f2f3fd",
+      "$description": "#F2F3FD"
+    },
+    "--semi-indigo-1": {
+      "$type": "color",
+      "$value": "#e9eafb",
+      "$description": "#E9EAFB"
+    },
+    "--semi-indigo-2": {
+      "$type": "color",
+      "$value": "#cccff9",
+      "$description": "#CCCFF9"
+    },
+    "--semi-indigo-3": {
+      "$type": "color",
+      "$value": "#abb0f2",
+      "$description": "#ABB0F2"
+    },
+    "--semi-indigo-4": {
+      "$type": "color",
+      "$value": "#959bee",
+      "$description": "#959BEE"
+    },
+    "--semi-indigo-5": {
+      "$type": "color",
+      "$value": "#7c84ee",
+      "$description": "#7C84EE"
+    },
+    "--semi-indigo-6": {
+      "$type": "color",
+      "$value": "#5b65f5",
+      "$description": "#5B65F5"
+    },
+    "--semi-indigo-7": {
+      "$type": "color",
+      "$value": "#4752e6",
+      "$description": "#4752E6"
+    },
+    "--semi-indigo-8": {
+      "$type": "color",
+      "$value": "#333dcc",
+      "$description": "#333DCC"
+    },
+    "--semi-indigo-9": {
+      "$type": "color",
+      "$value": "#1e27a4",
+      "$description": "#1E27A4"
+    }
+  },
+  "light-blue": {
+    "--semi-light-blue-0": {
+      "$type": "color",
+      "$value": "#e7f8fe",
+      "$description": "#E7F8FE"
+    },
+    "--semi-light-blue-1": {
+      "$type": "color",
+      "$value": "#caeffc",
+      "$description": "#CAEFFC"
+    },
+    "--semi-light-blue-2": {
+      "$type": "color",
+      "$value": "#94ddff",
+      "$description": "#94DDFF"
+    },
+    "--semi-light-blue-3": {
+      "$type": "color",
+      "$value": "#24c4ff",
+      "$description": "#24C4FF"
+    },
+    "--semi-light-blue-4": {
+      "$type": "color",
+      "$value": "#00aff0",
+      "$description": "#00AFF0"
+    },
+    "--semi-light-blue-5": {
+      "$type": "color",
+      "$value": "#039bd3",
+      "$description": "#039BD3"
+    },
+    "--semi-light-blue-6": {
+      "$type": "color",
+      "$value": "#007fad",
+      "$description": "#007FAD"
+    },
+    "--semi-light-blue-7": {
+      "$type": "color",
+      "$value": "#056d94",
+      "$description": "#056D94"
+    },
+    "--semi-light-blue-8": {
+      "$type": "color",
+      "$value": "#0a5875",
+      "$description": "#0A5875"
+    },
+    "--semi-light-blue-9": {
+      "$type": "color",
+      "$value": "#044158",
+      "$description": "#044158"
+    }
+  },
+  "lime": {
+    "--semi-lime-0": {
+      "$type": "color",
+      "$value": "#f2f8d3",
+      "$description": "#F2F8D3"
+    },
+    "--semi-lime-1": {
+      "$type": "color",
+      "$value": "#e3f0a3",
+      "$description": "#E3F0A3"
+    },
+    "--semi-lime-2": {
+      "$type": "color",
+      "$value": "#c8dd5f",
+      "$description": "#C8DD5F"
+    },
+    "--semi-lime-3": {
+      "$type": "color",
+      "$value": "#a1c200",
+      "$description": "#A1C200"
+    },
+    "--semi-lime-4": {
+      "$type": "color",
+      "$value": "#95b200",
+      "$description": "#95B200"
+    },
+    "--semi-lime-5": {
+      "$type": "color",
+      "$value": "#819a04",
+      "$description": "#819A04"
+    },
+    "--semi-lime-6": {
+      "$type": "color",
+      "$value": "#6b7f06",
+      "$description": "#6B7F06"
+    },
+    "--semi-lime-7": {
+      "$type": "color",
+      "$value": "#5c6d08",
+      "$description": "#5C6D08"
+    },
+    "--semi-lime-8": {
+      "$type": "color",
+      "$value": "#4a5804",
+      "$description": "#4A5804"
+    },
+    "--semi-lime-9": {
+      "$type": "color",
+      "$value": "#333d00",
+      "$description": "#333D00"
+    }
+  },
+  "orange": {
+    "--semi-orange-0": {
+      "$type": "color",
+      "$value": "#fff3e5",
+      "$description": "#FFF3E5"
+    },
+    "--semi-orange-1": {
+      "$type": "color",
+      "$value": "#fee7cd",
+      "$description": "#FEE7CD"
+    },
+    "--semi-orange-2": {
+      "$type": "color",
+      "$value": "#fec88b",
+      "$description": "#FEC88B"
+    },
+    "--semi-orange-3": {
+      "$type": "color",
+      "$value": "#ffa338",
+      "$description": "#FFA338"
+    },
+    "--semi-orange-4": {
+      "$type": "color",
+      "$value": "#fa8500",
+      "$description": "#FA8500"
+    },
+    "--semi-orange-5": {
+      "$type": "color",
+      "$value": "#db7500",
+      "$description": "#DB7500"
+    },
+    "--semi-orange-6": {
+      "$type": "color",
+      "$value": "#b36205",
+      "$description": "#B36205"
+    },
+    "--semi-orange-7": {
+      "$type": "color",
+      "$value": "#9b5403",
+      "$description": "#9B5403"
+    },
+    "--semi-orange-8": {
+      "$type": "color",
+      "$value": "#7f4401",
+      "$description": "#7F4401"
+    },
+    "--semi-orange-9": {
+      "$type": "color",
+      "$value": "#5a3102",
+      "$description": "#5A3102"
+    }
+  },
+  "pink": {
+    "--semi-pink-0": {
+      "$type": "color",
+      "$value": "#fef0f8",
+      "$description": "#FEF0F8"
+    },
+    "--semi-pink-1": {
+      "$type": "color",
+      "$value": "#fee2f2",
+      "$description": "#FEE2F2"
+    },
+    "--semi-pink-2": {
+      "$type": "color",
+      "$value": "#f8c4e1",
+      "$description": "#F8C4E1"
+    },
+    "--semi-pink-3": {
+      "$type": "color",
+      "$value": "#f797cd",
+      "$description": "#F797CD"
+    },
+    "--semi-pink-4": {
+      "$type": "color",
+      "$value": "#f476bd",
+      "$description": "#F476BD"
+    },
+    "--semi-pink-5": {
+      "$type": "color",
+      "$value": "#ef57ad",
+      "$description": "#EF57AD"
+    },
+    "--semi-pink-6": {
+      "$type": "color",
+      "$value": "#d72d8d",
+      "$description": "#D72D8D"
+    },
+    "--semi-pink-7": {
+      "$type": "color",
+      "$value": "#b82879",
+      "$description": "#B82879"
+    },
+    "--semi-pink-8": {
+      "$type": "color",
+      "$value": "#9d1562",
+      "$description": "#9D1562"
+    },
+    "--semi-pink-9": {
+      "$type": "color",
+      "$value": "#730744",
+      "$description": "#730744"
+    }
+  },
+  "purple": {
+    "--semi-purple-0": {
+      "$type": "color",
+      "$value": "#fceefc",
+      "$description": "#FCEEFC"
+    },
+    "--semi-purple-1": {
+      "$type": "color",
+      "$value": "#f9e2f9",
+      "$description": "#F9E2F9"
+    },
+    "--semi-purple-2": {
+      "$type": "color",
+      "$value": "#f3c4f3",
+      "$description": "#F3C4F3"
+    },
+    "--semi-purple-3": {
+      "$type": "color",
+      "$value": "#e89be8",
+      "$description": "#E89BE8"
+    },
+    "--semi-purple-4": {
+      "$type": "color",
+      "$value": "#e27ee2",
+      "$description": "#E27EE2"
+    },
+    "--semi-purple-5": {
+      "$type": "color",
+      "$value": "#de59de",
+      "$description": "#DE59DE"
+    },
+    "--semi-purple-6": {
+      "$type": "color",
+      "$value": "#c82dc8",
+      "$description": "#C82DC8"
+    },
+    "--semi-purple-7": {
+      "$type": "color",
+      "$value": "#a82ea8",
+      "$description": "#A82EA8"
+    },
+    "--semi-purple-8": {
+      "$type": "color",
+      "$value": "#892489",
+      "$description": "#892489"
+    },
+    "--semi-purple-9": {
+      "$type": "color",
+      "$value": "#6a116a",
+      "$description": "#6A116A"
+    }
+  },
+  "red": {
+    "--semi-red-0": {
+      "$type": "color",
+      "$value": "#fef0f0",
+      "$description": "#FEF0F0"
+    },
+    "--semi-red-1": {
+      "$type": "color",
+      "$value": "#fee3e2",
+      "$description": "#FEE3E2"
+    },
+    "--semi-red-2": {
+      "$type": "color",
+      "$value": "#fdc6c4",
+      "$description": "#FDC6C4"
+    },
+    "--semi-red-3": {
+      "$type": "color",
+      "$value": "#f89e9b",
+      "$description": "#F89E9B"
+    },
+    "--semi-red-4": {
+      "$type": "color",
+      "$value": "#f67e7a",
+      "$description": "#F67E7A"
+    },
+    "--semi-red-5": {
+      "$type": "color",
+      "$value": "#f75550",
+      "$description": "#F75550"
+    },
+    "--semi-red-6": {
+      "$type": "color",
+      "$value": "#e02f28",
+      "$description": "#E02F28"
+    },
+    "--semi-red-7": {
+      "$type": "color",
+      "$value": "#c71d18",
+      "$description": "#C71D18"
+    },
+    "--semi-red-8": {
+      "$type": "color",
+      "$value": "#a11c17",
+      "$description": "#A11C17"
+    },
+    "--semi-red-9": {
+      "$type": "color",
+      "$value": "#741915",
+      "$description": "#741915"
+    }
+  },
+  "violet": {
+    "--semi-violet-0": {
+      "$type": "color",
+      "$value": "#f5f0fe",
+      "$description": "#F5F0FE"
+    },
+    "--semi-violet-1": {
+      "$type": "color",
+      "$value": "#efe6fe",
+      "$description": "#EFE6FE"
+    },
+    "--semi-violet-2": {
+      "$type": "color",
+      "$value": "#dcc9fd",
+      "$description": "#DCC9FD"
+    },
+    "--semi-violet-3": {
+      "$type": "color",
+      "$value": "#c8a8ff",
+      "$description": "#C8A8FF"
+    },
+    "--semi-violet-4": {
+      "$type": "color",
+      "$value": "#b88fff",
+      "$description": "#B88FFF"
+    },
+    "--semi-violet-5": {
+      "$type": "color",
+      "$value": "#a571fe",
+      "$description": "#A571FE"
+    },
+    "--semi-violet-6": {
+      "$type": "color",
+      "$value": "#8e4efd",
+      "$description": "#8E4EFD"
+    },
+    "--semi-violet-7": {
+      "$type": "color",
+      "$value": "#7a32f5",
+      "$description": "#7A32F5"
+    },
+    "--semi-violet-8": {
+      "$type": "color",
+      "$value": "#611fd6",
+      "$description": "#611FD6"
+    },
+    "--semi-violet-9": {
+      "$type": "color",
+      "$value": "#4811a6",
+      "$description": "#4811A6"
+    }
+  },
+  "yellow": {
+    "--semi-yellow-0": {
+      "$type": "color",
+      "$value": "#fffce5",
+      "$description": "#FFFCE5"
+    },
+    "--semi-yellow-1": {
+      "$type": "color",
+      "$value": "#fff6a3",
+      "$description": "#FFF6A3"
+    },
+    "--semi-yellow-2": {
+      "$type": "color",
+      "$value": "#fff066",
+      "$description": "#FFF066"
+    },
+    "--semi-yellow-3": {
+      "$type": "color",
+      "$value": "#ffe928",
+      "$description": "#FFE928"
+    },
+    "--semi-yellow-4": {
+      "$type": "color",
+      "$value": "#f5dc00",
+      "$description": "#F5DC00"
+    },
+    "--semi-yellow-5": {
+      "$type": "color",
+      "$value": "#dbc500",
+      "$description": "#DBC500"
+    },
+    "--semi-yellow-6": {
+      "$type": "color",
+      "$value": "#b2a000",
+      "$description": "#B2A000"
+    },
+    "--semi-yellow-7": {
+      "$type": "color",
+      "$value": "#857700",
+      "$description": "#857700"
+    },
+    "--semi-yellow-8": {
+      "$type": "color",
+      "$value": "#635900",
+      "$description": "#635900"
+    },
+    "--semi-yellow-9": {
+      "$type": "color",
+      "$value": "#423c00",
+      "$description": "#423C00"
+    }
+  }
+}

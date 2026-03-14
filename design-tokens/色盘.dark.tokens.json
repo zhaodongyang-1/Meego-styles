@@ -1,0 +1,1476 @@
+{
+  "primary": {
+    "--semi-color-primary-light-active": {
+      "$type": "color",
+      "$value": "#667ef166"
+    },
+    "--semi-color-primary-light-hover": {
+      "$type": "color",
+      "$value": "#667ef14d"
+    },
+    "--semi-color-primary-light-default": {
+      "$type": "color",
+      "$value": "#667ef133"
+    },
+    "--semi-color-primary-disabled": {
+      "$type": "color",
+      "$value": "{brand.--semi-brand-2}"
+    },
+    "--semi-color-primary-active": {
+      "$type": "color",
+      "$value": "{brand.--semi-brand-6}"
+    },
+    "--semi-color-primary-hover": {
+      "$type": "color",
+      "$value": "{brand.--semi-brand-4}"
+    },
+    "--semi-color-primary": {
+      "$type": "color",
+      "$value": "{base_color.brand.--semi-brand-5}"
+    }
+  },
+  "white": {
+    "--semi-color-white": {
+      "$type": "color",
+      "$value": "#ffffff",
+      "$description": "白色 亮色/暗色模式都是白色"
+    }
+  },
+  "black": {
+    "--semi-color-black": {
+      "$type": "color",
+      "$value": "#000000"
+    }
+  },
+  "brand-ribbon": {
+    "--semi-color-brand-ribbon": {
+      "$type": "color",
+      "$value": "{brand.--semi-color-brand-ribbon}"
+    }
+  },
+  "brand-turquoise": {
+    "--semi-color-brand-turquoise": {
+      "$type": "color",
+      "$value": "{brand.--semi-color-brand-turquoise}"
+    }
+  },
+  "brand-cornflower": {
+    "--semi-color-brand-cornflower": {
+      "$type": "color",
+      "$value": "{brand.--semi-color-brand-cornflower}"
+    }
+  },
+  "banner": {
+    "--semi-color-banner": {
+      "$type": "color",
+      "$value": "{blue.--semi-blue-1}"
+    }
+  },
+  "text": {
+    "--semi-color-text-0": {
+      "$type": "color",
+      "$value": "{grey.--semi-grey-9}",
+      "$description": "文字颜色"
+    },
+    "--semi-color-text-1": {
+      "$type": "color",
+      "$value": "#f9f9f9cc",
+      "$description": "文字颜色 次要"
+    },
+    "--semi-color-text-2": {
+      "$type": "color",
+      "$value": "#f9f9f999",
+      "$description": "文字颜色 图标颜色 辅助信息"
+    },
+    "--semi-color-disabled-text": {
+      "$type": "color",
+      "$value": "#f9f9f966",
+      "$description": "文字颜色 禁用"
+    }
+  },
+  "card": {
+    "--semi-color-card": {
+      "$type": "color",
+      "$value": "#ffffff0d",
+      "$description": "卡片上的颜色，用于突出内容；在亮色模式下是白色的，在暗色模式上是带透明度的白色，适合不同暗色背景上的卡片"
+    }
+  },
+  "bg": {
+    "--semi-color-bg-0": {
+      "$type": "color",
+      "$value": "#232429",
+      "$description": "背景色 大部分全屏页面"
+    },
+    "--semi-color-bg-1": {
+      "$type": "color",
+      "$value": "#2f3037",
+      "$description": "背景色 抽屉"
+    },
+    "--semi-color-bg-2": {
+      "$type": "color",
+      "$value": "#3a3c45",
+      "$description": "背景色 弹窗"
+    },
+    "--semi-color-bg-3": {
+      "$type": "color",
+      "$value": "#464852",
+      "$description": "背景色 下拉菜单"
+    },
+    "--semi-color-bg-4": {
+      "$type": "color",
+      "$value": "#525460"
+    },
+    "--semi-color-bg-page-0": {
+      "$type": "color",
+      "$value": "#1e1f23",
+      "$description": "灰色背景 暗色模式较深（配合 bg-0 使用）"
+    },
+    "--semi-color-bg-page-1": {
+      "$type": "color",
+      "$value": "#2a2b31",
+      "$description": "灰色背景 较深（配合 bg-1 及以上 使用）"
+    },
+    "--semi-overlay-bg": {
+      "$type": "color",
+      "$value": "#16161a99",
+      "$description": "蒙层颜色"
+    }
+  },
+  "border": {
+    "--semi-color-border": {
+      "$type": "color",
+      "$value": "#ffffff14",
+      "$description": "边框色"
+    },
+    "--semi-color-border-card": {
+      "$type": "color",
+      "$value": "#ffffff1f",
+      "$description": "卡片的边框色 用于工作台卡片"
+    },
+    "--semi-color-disabled-border": {
+      "$type": "color",
+      "$value": "#ffffff0f",
+      "$description": "边框色 禁用"
+    }
+  },
+  "tag": {
+    "--semi-color-tag-red-0": {
+      "$type": "color",
+      "$value": "#fb49321a"
+    },
+    "--semi-color-tag-pink-0": {
+      "$type": "color",
+      "$value": "#eb2f711a"
+    },
+    "--semi-color-tag-purple-0": {
+      "$type": "color",
+      "$value": "#a033b31a"
+    },
+    "--semi-color-tag-violet-0": {
+      "$type": "color",
+      "$value": "#7246c91a"
+    },
+    "--semi-color-tag-indigo-0": {
+      "$type": "color",
+      "$value": "#4053b71a"
+    },
+    "--semi-color-tag-blue-0": {
+      "$type": "color",
+      "$value": "#2662d91a"
+    },
+    "--semi-color-tag-light-blue-0": {
+      "$type": "color",
+      "$value": "#139ff01a"
+    },
+    "--semi-color-tag-cyan-0": {
+      "$type": "color",
+      "$value": "#13a8b81a"
+    },
+    "--semi-color-tag-green-0": {
+      "$type": "color",
+      "$value": "#3eb3491a"
+    },
+    "--semi-color-tag-lime-0": {
+      "$type": "color",
+      "$value": "#a2d3111a"
+    },
+    "--semi-color-tag-orange-0": {
+      "$type": "color",
+      "$value": "#ff92141a"
+    },
+    "--semi-color-tag-yellow-0": {
+      "$type": "color",
+      "$value": "#fcce141a"
+    },
+    "--semi-color-tag-amber-0": {
+      "$type": "color",
+      "$value": "#f2b7261a"
+    },
+    "--semi-color-tag-grey-0": {
+      "$type": "color",
+      "$value": "#6b70751a"
+    },
+    "--semi-color-tag-cornflower-0": {
+      "$type": "color",
+      "$value": "#7b6cf714"
+    },
+    "--semi-color-tag-red-1": {
+      "$type": "color",
+      "$value": "#fb49324d"
+    },
+    "--semi-color-tag-pink-1": {
+      "$type": "color",
+      "$value": "#eb2f714d"
+    },
+    "--semi-color-tag-purple-1": {
+      "$type": "color",
+      "$value": "#a033b34d"
+    },
+    "--semi-color-tag-violet-1": {
+      "$type": "color",
+      "$value": "#7246c94d"
+    },
+    "--semi-color-tag-indigo-1": {
+      "$type": "color",
+      "$value": "#4053b74d"
+    },
+    "--semi-color-tag-blue-1": {
+      "$type": "color",
+      "$value": "#2662d94d"
+    },
+    "--semi-color-tag-light-blue-1": {
+      "$type": "color",
+      "$value": "#139ff04d"
+    },
+    "--semi-color-tag-cyan-1": {
+      "$type": "color",
+      "$value": "#13a8b84d"
+    },
+    "--semi-color-tag-green-1": {
+      "$type": "color",
+      "$value": "#3eb3494d"
+    },
+    "--semi-color-tag-lime-1": {
+      "$type": "color",
+      "$value": "#a2d3114d"
+    },
+    "--semi-color-tag-orange-1": {
+      "$type": "color",
+      "$value": "#ff92144d"
+    },
+    "--semi-color-tag-yellow-1": {
+      "$type": "color",
+      "$value": "#fcce144d"
+    },
+    "--semi-color-tag-amber-1": {
+      "$type": "color",
+      "$value": "#f2b7264d"
+    },
+    "--semi-color-tag-grey-1": {
+      "$type": "color",
+      "$value": "#6b70754d"
+    },
+    "--semi-color-tag-cornflower-1": {
+      "$type": "color",
+      "$value": "#7b6cf74d"
+    },
+    "--semi-color-tag-red-2": {
+      "$type": "color",
+      "$value": "#fb493299"
+    },
+    "--semi-color-tag-pink-2": {
+      "$type": "color",
+      "$value": "#eb2f7199"
+    },
+    "--semi-color-tag-purple-2": {
+      "$type": "color",
+      "$value": "#a033b399"
+    },
+    "--semi-color-tag-violet-2": {
+      "$type": "color",
+      "$value": "#7246c999"
+    },
+    "--semi-color-tag-indigo-2": {
+      "$type": "color",
+      "$value": "#4053b799"
+    },
+    "--semi-color-tag-blue-2": {
+      "$type": "color",
+      "$value": "#2662d999"
+    },
+    "--semi-color-tag-light-blue-2": {
+      "$type": "color",
+      "$value": "#139ff099"
+    },
+    "--semi-color-tag-cyan-2": {
+      "$type": "color",
+      "$value": "#13a8b899"
+    },
+    "--semi-color-tag-green-2": {
+      "$type": "color",
+      "$value": "#3eb34999"
+    },
+    "--semi-color-tag-lime-2": {
+      "$type": "color",
+      "$value": "#a2d31199"
+    },
+    "--semi-color-tag-orange-2": {
+      "$type": "color",
+      "$value": "#ff921499"
+    },
+    "--semi-color-tag-yellow-2": {
+      "$type": "color",
+      "$value": "#fcce1499"
+    },
+    "--semi-color-tag-amber-2": {
+      "$type": "color",
+      "$value": "#f2b72699"
+    },
+    "--semi-color-tag-grey-2": {
+      "$type": "color",
+      "$value": "#6b707599"
+    },
+    "--semi-color-tag-cornflower-2": {
+      "$type": "color",
+      "$value": "#7b6cf799"
+    },
+    "--semi-color-tag-red-3": {
+      "$type": "color",
+      "$value": "#fc725ae5"
+    },
+    "--semi-color-tag-purple-3": {
+      "$type": "color",
+      "$value": "#b553c2e5"
+    },
+    "--semi-color-tag-indigo-3": {
+      "$type": "color",
+      "$value": "#5f71c5e5"
+    },
+    "--semi-color-tag-light-blue-3": {
+      "$type": "color",
+      "$value": "#40b4f3e5"
+    },
+    "--semi-color-tag-lime-3": {
+      "$type": "color",
+      "$value": "#a2d311e5"
+    },
+    "--semi-color-tag-pink-3": {
+      "$type": "color",
+      "$value": "#ef5686e5"
+    },
+    "--semi-color-tag-orange-3": {
+      "$type": "color",
+      "$value": "#ffae43e5"
+    },
+    "--semi-color-tag-grey-3": {
+      "$type": "color",
+      "$value": "#888d92e5"
+    },
+    "--semi-color-tag-amber-3": {
+      "$type": "color",
+      "$value": "#f5ca50e5"
+    },
+    "--semi-color-tag-cyan-3": {
+      "$type": "color",
+      "$value": "#38bbc6e5"
+    },
+    "--semi-color-tag-green-3": {
+      "$type": "color",
+      "$value": "#5dc264e5"
+    },
+    "--semi-color-tag-yellow-3": {
+      "$type": "color",
+      "$value": "#fdde43e5"
+    },
+    "--semi-color-tag-blue-3": {
+      "$type": "color",
+      "$value": "#3370ebe5"
+    },
+    "--semi-color-tag-violet-3": {
+      "$type": "color",
+      "$value": "#a571fee5"
+    },
+    "--semi-color-tag-cornflower-3": {
+      "$type": "color",
+      "$value": "#9c93fbe5"
+    }
+  },
+  "fill": {
+    "--semi-color-fill-0": {
+      "$type": "color",
+      "$value": "#ffffff12",
+      "$description": "交互色 hover"
+    },
+    "--semi-color-fill-1": {
+      "$type": "color",
+      "$value": "#ffffff17",
+      "$description": "交互色 press"
+    },
+    "--semi-color-fill-2": {
+      "$type": "color",
+      "$value": "#ffffff21",
+      "$description": "交互色"
+    },
+    "--semi-color-disabled-fill": {
+      "$type": "color",
+      "$value": "#e6e8ea0a",
+      "$description": "交互色 禁用"
+    }
+  },
+  "semantic": {
+    "--semi-color-success": {
+      "$type": "color",
+      "$value": "{green.--semi-green-5}"
+    },
+    "--semi-color-success-hover": {
+      "$type": "color",
+      "$value": "{green.--semi-green-4}"
+    },
+    "--semi-color-success-active": {
+      "$type": "color",
+      "$value": "{green.--semi-green-6}"
+    },
+    "--semi-color-success-Disabled": {
+      "$type": "color",
+      "$value": "{green.--semi-green-2}"
+    },
+    "--semi-color-success-light-default": {
+      "$type": "color",
+      "$value": "#1ba70c33"
+    },
+    "--semi-color-success-light-hover": {
+      "$type": "color",
+      "$value": "#1ba70c4d"
+    },
+    "--semi-color-success-light-active": {
+      "$type": "color",
+      "$value": "#1ba70c66"
+    },
+    "--semi-color-success-light-disable": {
+      "$type": "color",
+      "$value": "#1ba70c1a"
+    },
+    "--semi-color-danger": {
+      "$type": "color",
+      "$value": "{red.--semi-red-5}"
+    },
+    "--semi-color-danger-hover": {
+      "$type": "color",
+      "$value": "{red.--semi-red-4}"
+    },
+    "--semi-color-danger-active": {
+      "$type": "color",
+      "$value": "{red.--semi-red-6}"
+    },
+    "--semi-color-danger-light-default": {
+      "$type": "color",
+      "$value": "#fc725a33"
+    },
+    "--semi-color-danger-light-hover": {
+      "$type": "color",
+      "$value": "#fc725a4d"
+    },
+    "--semi-color-danger-light-active": {
+      "$type": "color",
+      "$value": "#fc725a66"
+    },
+    "--semi-color-warning": {
+      "$type": "color",
+      "$value": "{orange.--semi-orange-5}"
+    },
+    "--semi-color-warning-hover": {
+      "$type": "color",
+      "$value": "{orange.--semi-orange-4}"
+    },
+    "--semi-color-warning-active": {
+      "$type": "color",
+      "$value": "{orange.--semi-orange-6}"
+    },
+    "--semi-color-warning-light-default": {
+      "$type": "color",
+      "$value": "#ffae4333"
+    },
+    "--semi-color-warning-light-hover": {
+      "$type": "color",
+      "$value": "#ffae434d"
+    },
+    "--semi-color-warning-light-active": {
+      "$type": "color",
+      "$value": "#ffae4366"
+    }
+  },
+  "dataV-cat": {
+    "--semi-color-dataV-cat-0": {
+      "$type": "color",
+      "$value": "{brand.--semi-color-brand-cornflower}"
+    },
+    "--semi-color-dataV-cat-1": {
+      "$type": "color",
+      "$value": "{brand.--semi-color-brand-turquoise}"
+    },
+    "--semi-color-dataV-cat-2": {
+      "$type": "color",
+      "$value": "#dfb743"
+    },
+    "--semi-color-dataV-cat-3": {
+      "$type": "color",
+      "$value": "#6696f1"
+    },
+    "--semi-color-dataV-cat-4": {
+      "$type": "color",
+      "$value": "#d14642"
+    },
+    "--semi-color-dataV-cat-5": {
+      "$type": "color",
+      "$value": "#b85e1a"
+    },
+    "--semi-color-dataV-cat-light-0": {
+      "$type": "color",
+      "$value": "#7b6cf726"
+    },
+    "--semi-color-dataV-cat-light-1": {
+      "$type": "color",
+      "$value": "#19caf726"
+    },
+    "--semi-color-dataV-cat-light-2": {
+      "$type": "color",
+      "$value": "#ef568626"
+    },
+    "--semi-color-dataV-cat-light-3": {
+      "$type": "color",
+      "$value": "#c6cacd26"
+    },
+    "--semi-color-dataV-cat-light-4": {
+      "$type": "color",
+      "$value": "#13a8b826"
+    },
+    "--semi-color-dataV-cat-light-5": {
+      "$type": "color",
+      "$value": "#ff921426"
+    },
+    "--semi-color-dataV-cat-light-6": {
+      "$type": "color",
+      "$value": "#5f71c526"
+    },
+    "--semi-color-dataV-cat-light-7": {
+      "$type": "color",
+      "$value": "#3eb34926"
+    },
+    "--semi-color-dataV-cat-light-8": {
+      "$type": "color",
+      "$value": "#a288df26"
+    },
+    "--semi-color-dataV-cat-light-9": {
+      "$type": "color",
+      "$value": "#f2b72626"
+    },
+    "--semi-color-dataV-cat-light-10": {
+      "$type": "color",
+      "$value": "#2662d926"
+    },
+    "--semi-color-dataV-cat-light-11": {
+      "$type": "color",
+      "$value": "#ca78d126"
+    },
+    "--semi-color-dataV-cat-light-12": {
+      "$type": "color",
+      "$value": "#38bbc626"
+    },
+    "--semi-color-dataV-cat-light-13": {
+      "$type": "color",
+      "$value": "#f37e9f26"
+    }
+  },
+  "info": {
+    "--semi-color-info": {
+      "$type": "color",
+      "$value": "{brand.--semi-brand-4}"
+    },
+    "--semi-color-info-hover": {
+      "$type": "color",
+      "$value": "{brand.--semi-brand-5}"
+    },
+    "--semi-color-info-active": {
+      "$type": "color",
+      "$value": "{brand.--semi-brand-6}"
+    },
+    "--semi-color-info-disabled": {
+      "$type": "color",
+      "$value": "{brand.--semi-brand-2}"
+    },
+    "--semi-color-info-light-default": {
+      "$type": "color",
+      "$value": "#425dee"
+    },
+    "--semi-color-info-light-hover": {
+      "$type": "color",
+      "$value": "#425dee4d"
+    },
+    "--semi-color-info-light-active": {
+      "$type": "color",
+      "$value": "#425dee66"
+    }
+  },
+  "link": {
+    "--semi-color-link": {
+      "$type": "color",
+      "$value": "{brand.--semi-brand-6}"
+    },
+    "--semi-color-link-hover": {
+      "$type": "color",
+      "$value": "{brand.--semi-brand-7}"
+    },
+    "--semi-color-link-active": {
+      "$type": "color",
+      "$value": "{brand.--semi-brand-8}"
+    },
+    "--semi-color-link-visited": {
+      "$type": "color",
+      "$value": "{brand.--semi-brand-6}"
+    }
+  },
+  "tips": {
+    "--semi-color-tips": {
+      "$type": "color",
+      "$value": "{grey.--semi-grey-3}",
+      "$description": "tooltips 批量操作 背景色 默认"
+    },
+    "--semi-color-tips-hover": {
+      "$type": "color",
+      "$value": "{grey.--semi-grey-4}",
+      "$description": "tooltips 批量操作 背景色 hover"
+    },
+    "--semi-color-tips-active": {
+      "$type": "color",
+      "$value": "{grey.--semi-grey-5}",
+      "$description": "tooltips 批量操作 背景色 press"
+    },
+    "--semi-color-tips-link": {
+      "$type": "color",
+      "$value": "{brand.--semi-brand-6}",
+      "$description": "tooltips 上的链接 默认"
+    },
+    "--semi-color-tips-link-hover": {
+      "$type": "color",
+      "$value": "{brand.--semi-brand-5}",
+      "$description": "tooltips 上的链接 hover"
+    },
+    "--semi-color-tips-link-active": {
+      "$type": "color",
+      "$value": "{brand.--semi-brand-7}",
+      "$description": "tooltips 上的链接 press"
+    }
+  },
+  "colorgantt": {
+    "--semi-color-colorgantt-tag": {
+      "$type": "color",
+      "$value": "#1c1f234d",
+      "$description": "用于彩色甘特条上的 tag 背景色，亮色暗色都是黑色透明度的颜色"
+    }
+  },
+  "shadow": {
+    "--semi-color-shadow": {
+      "$type": "color",
+      "$value": "#0000000a"
+    }
+  },
+  "cornflower-light": {
+    "--semi-color-cornflower-light-default": {
+      "$type": "color",
+      "$value": "#7b6cf733"
+    },
+    "--semi-color-cornflower-light-hover": {
+      "$type": "color",
+      "$value": "#7b6cf74d"
+    },
+    "--semi-color-cornflower-light-active": {
+      "$type": "color",
+      "$value": "#7b6cf766"
+    }
+  },
+  "dataV-seq": {
+    "--semi-color-dataV-seq-0": {
+      "$type": "color",
+      "$value": "{cornflower.--semi-cornflower-0}"
+    },
+    "--semi-color-dataV-seq-1": {
+      "$type": "color",
+      "$value": "{cornflower.--semi-cornflower-1}"
+    },
+    "--semi-color-dataV-seq-2": {
+      "$type": "color",
+      "$value": "{cornflower.--semi-cornflower-2}"
+    },
+    "--semi-color-dataV-seq-3": {
+      "$type": "color",
+      "$value": "{cornflower.--semi-cornflower-3}"
+    },
+    "--semi-color-dataV-seq-4": {
+      "$type": "color",
+      "$value": "{cornflower.--semi-cornflower-4}"
+    },
+    "--semi-color-dataV-seq-5": {
+      "$type": "color",
+      "$value": "{cornflower.--semi-cornflower-5}"
+    },
+    "--semi-color-dataV-seq-6": {
+      "$type": "color",
+      "$value": "{cornflower.--semi-cornflower-6}"
+    },
+    "--semi-color-dataV-seq-7": {
+      "$type": "color",
+      "$value": "{cornflower.--semi-cornflower-7}"
+    },
+    "--semi-color-dataV-seq-8": {
+      "$type": "color",
+      "$value": "{cornflower.--semi-cornflower-8}"
+    },
+    "--semi-color-dataV-seq-9": {
+      "$type": "color",
+      "$value": "{cornflower.--semi-cornflower-9}"
+    }
+  },
+  "focus": {
+    "--semi-color-focus-border": {
+      "$type": "color",
+      "$value": "{brand.--semi-brand-4}",
+      "$description": "边框色 激活"
+    }
+  },
+  "nav": {
+    "--semi-color-nav-bg1": {
+      "$type": "color",
+      "$value": "#232429"
+    },
+    "--semi-color-nav-border": {
+      "$type": "color",
+      "$value": "#ffffff14"
+    },
+    "--semi-color-nav-divide": {
+      "$type": "color",
+      "$value": "#ffffff14"
+    },
+    "--semi-color-nav-hover": {
+      "$type": "color",
+      "$value": "#ffffff12"
+    },
+    "--semi-color-nav-icon-default": {
+      "$type": "color",
+      "$value": "#e6e8ea40"
+    },
+    "--semi-color-nav-icon-select": {
+      "$type": "color",
+      "$value": "{primary.--semi-primary-5}"
+    },
+    "--semi-color-nav-search": {
+      "$type": "color",
+      "$value": "#f9f9f999"
+    },
+    "--semi-color-nav-text": {
+      "$type": "color",
+      "$value": "#f9f9f999"
+    }
+  },
+  "base_color": {
+    "brand": {
+      "--semi-brand-0": {
+        "$type": "color",
+        "$value": "{brand.--semi-brand-0}"
+      },
+      "--semi-brand-1": {
+        "$type": "color",
+        "$value": "{brand.--semi-brand-1}"
+      },
+      "--semi-brand-2": {
+        "$type": "color",
+        "$value": "{brand.--semi-brand-2}"
+      },
+      "--semi-brand-3": {
+        "$type": "color",
+        "$value": "{brand.--semi-brand-3}"
+      },
+      "--semi-brand-4": {
+        "$type": "color",
+        "$value": "{brand.--semi-brand-4}"
+      },
+      "--semi-brand-5": {
+        "$type": "color",
+        "$value": "{brand.--semi-brand-5}"
+      },
+      "--semi-brand-6": {
+        "$type": "color",
+        "$value": "{brand.--semi-brand-6}"
+      },
+      "--semi-brand-7": {
+        "$type": "color",
+        "$value": "{brand.--semi-brand-7}"
+      },
+      "--semi-brand-8": {
+        "$type": "color",
+        "$value": "{brand.--semi-brand-8}"
+      },
+      "--semi-brand-9": {
+        "$type": "color",
+        "$value": "{brand.--semi-brand-9}"
+      }
+    },
+    "cornflower": {
+      "--semi-cornflower-0": {
+        "$type": "color",
+        "$value": "{cornflower.--semi-cornflower-0}"
+      },
+      "--semi-cornflower-1": {
+        "$type": "color",
+        "$value": "{cornflower.--semi-cornflower-1}"
+      },
+      "--semi-cornflower-2": {
+        "$type": "color",
+        "$value": "{cornflower.--semi-cornflower-2}"
+      },
+      "--semi-cornflower-3": {
+        "$type": "color",
+        "$value": "{cornflower.--semi-cornflower-3}"
+      },
+      "--semi-cornflower-4": {
+        "$type": "color",
+        "$value": "{cornflower.--semi-cornflower-4}"
+      },
+      "--semi-cornflower-5": {
+        "$type": "color",
+        "$value": "{cornflower.--semi-cornflower-5}"
+      },
+      "--semi-cornflower-6": {
+        "$type": "color",
+        "$value": "{cornflower.--semi-cornflower-6}"
+      },
+      "--semi-cornflower-7": {
+        "$type": "color",
+        "$value": "{cornflower.--semi-cornflower-7}"
+      },
+      "--semi-cornflower-8": {
+        "$type": "color",
+        "$value": "{cornflower.--semi-cornflower-8}"
+      },
+      "--semi-cornflower-9": {
+        "$type": "color",
+        "$value": "{cornflower.--semi-cornflower-9}"
+      }
+    },
+    "red": {
+      "--semi-red-0": {
+        "$type": "color",
+        "$value": "{red.--semi-red-0}"
+      },
+      "--semi-red-1": {
+        "$type": "color",
+        "$value": "{red.--semi-red-1}"
+      },
+      "--semi-red-2": {
+        "$type": "color",
+        "$value": "{red.--semi-red-2}"
+      },
+      "--semi-red-3": {
+        "$type": "color",
+        "$value": "{red.--semi-red-3}"
+      },
+      "--semi-red-4": {
+        "$type": "color",
+        "$value": "{red.--semi-red-4}"
+      },
+      "--semi-red-5": {
+        "$type": "color",
+        "$value": "{red.--semi-red-5}"
+      },
+      "--semi-red-6": {
+        "$type": "color",
+        "$value": "{red.--semi-red-6}"
+      },
+      "--semi-red-7": {
+        "$type": "color",
+        "$value": "{red.--semi-red-7}"
+      },
+      "--semi-red-8": {
+        "$type": "color",
+        "$value": "{red.--semi-red-8}"
+      },
+      "--semi-red-9": {
+        "$type": "color",
+        "$value": "{red.--semi-red-9}"
+      }
+    },
+    "pink": {
+      "--semi-pink-0": {
+        "$type": "color",
+        "$value": "{pink.--semi-pink-0}"
+      },
+      "--semi-pink-1": {
+        "$type": "color",
+        "$value": "{pink.--semi-pink-1}"
+      },
+      "--semi-pink-2": {
+        "$type": "color",
+        "$value": "{pink.--semi-pink-2}"
+      },
+      "--semi-pink-3": {
+        "$type": "color",
+        "$value": "{pink.--semi-pink-3}"
+      },
+      "--semi-pink-4": {
+        "$type": "color",
+        "$value": "{pink.--semi-pink-4}"
+      },
+      "--semi-pink-5": {
+        "$type": "color",
+        "$value": "{pink.--semi-pink-5}"
+      },
+      "--semi-pink-6": {
+        "$type": "color",
+        "$value": "{pink.--semi-pink-6}"
+      },
+      "--semi-pink-7": {
+        "$type": "color",
+        "$value": "{pink.--semi-pink-7}"
+      },
+      "--semi-pink-8": {
+        "$type": "color",
+        "$value": "{pink.--semi-pink-8}"
+      },
+      "--semi-pink-9": {
+        "$type": "color",
+        "$value": "{pink.--semi-pink-9}"
+      }
+    },
+    "purple": {
+      "--semi-purple-0": {
+        "$type": "color",
+        "$value": "{purple.--semi-purple-0}"
+      },
+      "--semi-purple-1": {
+        "$type": "color",
+        "$value": "{purple.--semi-purple-1}"
+      },
+      "--semi-purple-2": {
+        "$type": "color",
+        "$value": "{purple.--semi-purple-2}"
+      },
+      "--semi-purple-3": {
+        "$type": "color",
+        "$value": "{purple.--semi-purple-3}"
+      },
+      "--semi-purple-4": {
+        "$type": "color",
+        "$value": "{purple.--semi-purple-4}"
+      },
+      "--semi-purple-5": {
+        "$type": "color",
+        "$value": "{purple.--semi-purple-5}"
+      },
+      "--semi-purple-6": {
+        "$type": "color",
+        "$value": "{purple.--semi-purple-6}"
+      },
+      "--semi-purple-7": {
+        "$type": "color",
+        "$value": "{purple.--semi-purple-7}"
+      },
+      "--semi-purple-8": {
+        "$type": "color",
+        "$value": "{purple.--semi-purple-8}"
+      },
+      "--semi-purple-9": {
+        "$type": "color",
+        "$value": "{purple.--semi-purple-9}"
+      }
+    },
+    "violet": {
+      "--semi-violet-0": {
+        "$type": "color",
+        "$value": "{violet.--semi-violet-0}"
+      },
+      "--semi-violet-1": {
+        "$type": "color",
+        "$value": "{violet.--semi-violet-1}"
+      },
+      "--semi-violet-2": {
+        "$type": "color",
+        "$value": "{violet.--semi-violet-2}"
+      },
+      "--semi-violet-3": {
+        "$type": "color",
+        "$value": "{violet.--semi-violet-3}"
+      },
+      "--semi-violet-4": {
+        "$type": "color",
+        "$value": "{violet.--semi-violet-4}"
+      },
+      "--semi-violet-5": {
+        "$type": "color",
+        "$value": "{violet.--semi-violet-5}"
+      },
+      "--semi-violet-6": {
+        "$type": "color",
+        "$value": "{violet.--semi-violet-6}"
+      },
+      "--semi-violet-7": {
+        "$type": "color",
+        "$value": "{violet.--semi-violet-7}"
+      },
+      "--semi-violet-8": {
+        "$type": "color",
+        "$value": "{violet.--semi-violet-8}"
+      },
+      "--semi-violet-9": {
+        "$type": "color",
+        "$value": "{violet.--semi-violet-9}"
+      }
+    },
+    "indigo": {
+      "--semi-indigo-0": {
+        "$type": "color",
+        "$value": "{indigo.--semi-indigo-0}"
+      },
+      "--semi-indigo-1": {
+        "$type": "color",
+        "$value": "{indigo.--semi-indigo-1}"
+      },
+      "--semi-indigo-2": {
+        "$type": "color",
+        "$value": "{indigo.--semi-indigo-2}"
+      },
+      "--semi-indigo-3": {
+        "$type": "color",
+        "$value": "{indigo.--semi-indigo-3}"
+      },
+      "--semi-indigo-4": {
+        "$type": "color",
+        "$value": "{indigo.--semi-indigo-4}"
+      },
+      "--semi-indigo-5": {
+        "$type": "color",
+        "$value": "{indigo.--semi-indigo-5}"
+      },
+      "--semi-indigo-6": {
+        "$type": "color",
+        "$value": "{indigo.--semi-indigo-6}"
+      },
+      "--semi-indigo-7": {
+        "$type": "color",
+        "$value": "{indigo.--semi-indigo-7}"
+      },
+      "--semi-indigo-8": {
+        "$type": "color",
+        "$value": "{indigo.--semi-indigo-8}"
+      },
+      "--semi-indigo-9": {
+        "$type": "color",
+        "$value": "{indigo.--semi-indigo-9}"
+      }
+    },
+    "blue": {
+      "--semi-blue-0": {
+        "$type": "color",
+        "$value": "{blue.--semi-blue-0}"
+      },
+      "--semi-blue-1": {
+        "$type": "color",
+        "$value": "{blue.--semi-blue-1}"
+      },
+      "--semi-blue-2": {
+        "$type": "color",
+        "$value": "{blue.--semi-blue-2}"
+      },
+      "--semi-blue-3": {
+        "$type": "color",
+        "$value": "{blue.--semi-blue-3}"
+      },
+      "--semi-blue-4": {
+        "$type": "color",
+        "$value": "{blue.--semi-blue-4}"
+      },
+      "--semi-blue-5": {
+        "$type": "color",
+        "$value": "{blue.--semi-blue-5}"
+      },
+      "--semi-blue-6": {
+        "$type": "color",
+        "$value": "{blue.--semi-blue-6}"
+      },
+      "--semi-blue-7": {
+        "$type": "color",
+        "$value": "{blue.--semi-blue-7}"
+      },
+      "--semi-blue-8": {
+        "$type": "color",
+        "$value": "{blue.--semi-blue-8}"
+      },
+      "--semi-blue-9": {
+        "$type": "color",
+        "$value": "{blue.--semi-blue-9}"
+      }
+    },
+    "light-blue": {
+      "--semi-light-blue-0": {
+        "$type": "color",
+        "$value": "{light-blue.--semi-light-blue-0}"
+      },
+      "--semi-light-blue-1": {
+        "$type": "color",
+        "$value": "{light-blue.--semi-light-blue-1}"
+      },
+      "--semi-light-blue-2": {
+        "$type": "color",
+        "$value": "{light-blue.--semi-light-blue-2}"
+      },
+      "--semi-light-blue-3": {
+        "$type": "color",
+        "$value": "{light-blue.--semi-light-blue-3}"
+      },
+      "--semi-light-blue-4": {
+        "$type": "color",
+        "$value": "{light-blue.--semi-light-blue-4}"
+      },
+      "--semi-light-blue-5": {
+        "$type": "color",
+        "$value": "{light-blue.--semi-light-blue-5}"
+      },
+      "--semi-light-blue-6": {
+        "$type": "color",
+        "$value": "{light-blue.--semi-light-blue-6}"
+      },
+      "--semi-light-blue-7": {
+        "$type": "color",
+        "$value": "{light-blue.--semi-light-blue-7}"
+      },
+      "--semi-light-blue-8": {
+        "$type": "color",
+        "$value": "{light-blue.--semi-light-blue-8}"
+      },
+      "--semi-light-blue-9": {
+        "$type": "color",
+        "$value": "{light-blue.--semi-light-blue-9}"
+      }
+    },
+    "cyan": {
+      "--semi-cyan-0": {
+        "$type": "color",
+        "$value": "{cyan.--semi-cyan-0}"
+      },
+      "--semi-cyan-1": {
+        "$type": "color",
+        "$value": "{cyan.--semi-cyan-1}"
+      },
+      "--semi-cyan-2": {
+        "$type": "color",
+        "$value": "{cyan.--semi-cyan-2}"
+      },
+      "--semi-cyan-3": {
+        "$type": "color",
+        "$value": "{cyan.--semi-cyan-3}"
+      },
+      "--semi-cyan-4": {
+        "$type": "color",
+        "$value": "{cyan.--semi-cyan-4}"
+      },
+      "--semi-cyan-5": {
+        "$type": "color",
+        "$value": "{cyan.--semi-cyan-5}"
+      },
+      "--semi-cyan-6": {
+        "$type": "color",
+        "$value": "{cyan.--semi-cyan-6}"
+      },
+      "--semi-cyan-7": {
+        "$type": "color",
+        "$value": "{cyan.--semi-cyan-7}"
+      },
+      "--semi-cyan-8": {
+        "$type": "color",
+        "$value": "{cyan.--semi-cyan-8}"
+      },
+      "--semi-cyan-9": {
+        "$type": "color",
+        "$value": "{cyan.--semi-cyan-9}"
+      }
+    },
+    "green": {
+      "--semi-green-0": {
+        "$type": "color",
+        "$value": "{green.--semi-green-0}"
+      },
+      "--semi-green-1": {
+        "$type": "color",
+        "$value": "{green.--semi-green-1}"
+      },
+      "--semi-green-2": {
+        "$type": "color",
+        "$value": "{green.--semi-green-2}"
+      },
+      "--semi-green-3": {
+        "$type": "color",
+        "$value": "{green.--semi-green-3}"
+      },
+      "--semi-green-4": {
+        "$type": "color",
+        "$value": "{green.--semi-green-4}"
+      },
+      "--semi-green-5": {
+        "$type": "color",
+        "$value": "{green.--semi-green-5}"
+      },
+      "--semi-green-6": {
+        "$type": "color",
+        "$value": "{green.--semi-green-6}"
+      },
+      "--semi-green-7": {
+        "$type": "color",
+        "$value": "{green.--semi-green-7}"
+      },
+      "--semi-green-8": {
+        "$type": "color",
+        "$value": "{green.--semi-green-8}"
+      },
+      "--semi-green-9": {
+        "$type": "color",
+        "$value": "{green.--semi-green-9}"
+      }
+    },
+    "lime": {
+      "--semi-lime-0": {
+        "$type": "color",
+        "$value": "{lime.--semi-lime-0}"
+      },
+      "--semi-lime-1": {
+        "$type": "color",
+        "$value": "{lime.--semi-lime-1}"
+      },
+      "--semi-lime-2": {
+        "$type": "color",
+        "$value": "{lime.--semi-lime-2}"
+      },
+      "--semi-lime-3": {
+        "$type": "color",
+        "$value": "{lime.--semi-lime-3}"
+      },
+      "--semi-lime-4": {
+        "$type": "color",
+        "$value": "{lime.--semi-lime-4}"
+      },
+      "--semi-lime-5": {
+        "$type": "color",
+        "$value": "{lime.--semi-lime-5}"
+      },
+      "--semi-lime-6": {
+        "$type": "color",
+        "$value": "{lime.--semi-lime-6}"
+      },
+      "--semi-lime-7": {
+        "$type": "color",
+        "$value": "{lime.--semi-lime-7}"
+      },
+      "--semi-lime-8": {
+        "$type": "color",
+        "$value": "{lime.--semi-lime-8}"
+      },
+      "--semi-lime-9": {
+        "$type": "color",
+        "$value": "{lime.--semi-lime-9}"
+      }
+    },
+    "yellow": {
+      "--semi-yellow-0": {
+        "$type": "color",
+        "$value": "{yellow.--semi-yellow-0}"
+      },
+      "--semi-yellow-1": {
+        "$type": "color",
+        "$value": "{yellow.--semi-yellow-1}"
+      },
+      "--semi-yellow-2": {
+        "$type": "color",
+        "$value": "{yellow.--semi-yellow-2}"
+      },
+      "--semi-yellow-3": {
+        "$type": "color",
+        "$value": "{yellow.--semi-yellow-3}"
+      },
+      "--semi-yellow-4": {
+        "$type": "color",
+        "$value": "{yellow.--semi-yellow-4}"
+      },
+      "--semi-yellow-5": {
+        "$type": "color",
+        "$value": "{yellow.--semi-yellow-5}"
+      },
+      "--semi-yellow-6": {
+        "$type": "color",
+        "$value": "{yellow.--semi-yellow-6}"
+      },
+      "--semi-yellow-7": {
+        "$type": "color",
+        "$value": "{yellow.--semi-yellow-7}"
+      },
+      "--semi-yellow-8": {
+        "$type": "color",
+        "$value": "{yellow.--semi-yellow-8}"
+      },
+      "--semi-yellow-9": {
+        "$type": "color",
+        "$value": "{yellow.--semi-yellow-9}"
+      }
+    },
+    "amber": {
+      "--semi-amber-0": {
+        "$type": "color",
+        "$value": "{amber.--semi-amber-0}"
+      },
+      "--semi-amber-1": {
+        "$type": "color",
+        "$value": "{amber.--semi-amber-1}"
+      },
+      "--semi-amber-2": {
+        "$type": "color",
+        "$value": "{amber.--semi-amber-2}"
+      },
+      "--semi-amber-3": {
+        "$type": "color",
+        "$value": "{amber.--semi-amber-3}"
+      },
+      "--semi-amber-4": {
+        "$type": "color",
+        "$value": "{amber.--semi-amber-4}"
+      },
+      "--semi-amber-5": {
+        "$type": "color",
+        "$value": "{amber.--semi-amber-5}"
+      },
+      "--semi-amber-6": {
+        "$type": "color",
+        "$value": "{amber.--semi-amber-6}"
+      },
+      "--semi-amber-7": {
+        "$type": "color",
+        "$value": "{amber.--semi-amber-7}"
+      },
+      "--semi-amber-8": {
+        "$type": "color",
+        "$value": "{amber.--semi-amber-8}"
+      },
+      "--semi-amber-9": {
+        "$type": "color",
+        "$value": "{amber.--semi-amber-9}"
+      }
+    },
+    "orange": {
+      "--semi-orange-0": {
+        "$type": "color",
+        "$value": "{orange.--semi-orange-0}"
+      },
+      "--semi-orange-1": {
+        "$type": "color",
+        "$value": "{orange.--semi-orange-1}"
+      },
+      "--semi-orange-2": {
+        "$type": "color",
+        "$value": "{orange.--semi-orange-2}"
+      },
+      "--semi-orange-3": {
+        "$type": "color",
+        "$value": "{orange.--semi-orange-3}"
+      },
+      "--semi-orange-4": {
+        "$type": "color",
+        "$value": "{orange.--semi-orange-4}"
+      },
+      "--semi-orange-5": {
+        "$type": "color",
+        "$value": "{orange.--semi-orange-5}"
+      },
+      "--semi-orange-6": {
+        "$type": "color",
+        "$value": "{orange.--semi-orange-6}"
+      },
+      "--semi-orange-7": {
+        "$type": "color",
+        "$value": "{orange.--semi-orange-7}"
+      },
+      "--semi-orange-8": {
+        "$type": "color",
+        "$value": "{orange.--semi-orange-8}"
+      },
+      "--semi-orange-9": {
+        "$type": "color",
+        "$value": "{orange.--semi-orange-9}"
+      }
+    },
+    "grey": {
+      "--semi-grey-0": {
+        "$type": "color",
+        "$value": "{grey.--semi-grey-0}"
+      },
+      "--semi-grey-1": {
+        "$type": "color",
+        "$value": "{grey.--semi-grey-1}"
+      },
+      "--semi-grey-2": {
+        "$type": "color",
+        "$value": "{grey.--semi-grey-2}"
+      },
+      "--semi-grey-3": {
+        "$type": "color",
+        "$value": "{grey.--semi-grey-3}"
+      },
+      "--semi-grey-4": {
+        "$type": "color",
+        "$value": "{grey.--semi-grey-4}"
+      },
+      "--semi-grey-5": {
+        "$type": "color",
+        "$value": "{grey.--semi-grey-5}"
+      },
+      "--semi-grey-6": {
+        "$type": "color",
+        "$value": "{grey.--semi-grey-6}"
+      },
+      "--semi-grey-7": {
+        "$type": "color",
+        "$value": "{grey.--semi-grey-7}"
+      },
+      "--semi-grey-8": {
+        "$type": "color",
+        "$value": "{grey.--semi-grey-8}"
+      },
+      "--semi-grey-9": {
+        "$type": "color",
+        "$value": "{grey.--semi-grey-9}"
+      }
+    }
+  },
+  "scrollbar": {
+    "--semi-color-scrollbar": {
+      "$type": "color",
+      "$value": "#888d9233"
+    },
+    "--semi-color-scrollbar-hover": {
+      "$type": "color",
+      "$value": "#888d9266"
+    },
+    "--semi-color-scrollbar-hori": {
+      "$type": "color",
+      "$value": "#888d9266"
+    },
+    "--semi-color-scrollbar-hori-hover": {
+      "$type": "color",
+      "$value": "#888d9299"
+    }
+  },
+  "gantt": {
+    "--semi-color-gantt-dayborder": {
+      "$type": "color",
+      "$value": "#6b70751a"
+    },
+    "--semi-color-gantt-weekendbg": {
+      "$type": "color",
+      "$value": "#6b707505"
+    }
+  }
+}

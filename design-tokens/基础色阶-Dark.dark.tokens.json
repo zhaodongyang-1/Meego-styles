@@ -1,0 +1,756 @@
+{
+  "primary": {
+    "--semi-primary-0": {
+      "$type": "color",
+      "$value": "#0f165f"
+    },
+    "--semi-primary-1": {
+      "$type": "color",
+      "$value": "#192483"
+    },
+    "--semi-primary-2": {
+      "$type": "color",
+      "$value": "#2434a7"
+    },
+    "--semi-primary-3": {
+      "$type": "color",
+      "$value": "#3247ca"
+    },
+    "--semi-primary-4": {
+      "$type": "color",
+      "$value": "#425dee"
+    },
+    "--semi-primary-5": {
+      "$type": "color",
+      "$value": "#667ef1"
+    },
+    "--semi-primary-6": {
+      "$type": "color",
+      "$value": "#8b9ff5"
+    },
+    "--semi-primary-7": {
+      "$type": "color",
+      "$value": "#b0bff8"
+    },
+    "--semi-primary-8": {
+      "$type": "color",
+      "$value": "#d7dffc"
+    },
+    "--semi-primary-9": {
+      "$type": "color",
+      "$value": "#f0f3fd"
+    },
+    "--semi-color-primary-light-active": {
+      "$type": "color",
+      "$value": "#667ef166"
+    },
+    "--semi-color-primary": {
+      "$type": "color",
+      "$value": "#667ef1"
+    },
+    "--semi-color-primary-hover": {
+      "$type": "color",
+      "$value": "#425dee"
+    },
+    "--semi-color-primary-active": {
+      "$type": "color",
+      "$value": "#8b9ff5"
+    },
+    "--semi-color-primary-disabled": {
+      "$type": "color",
+      "$value": "#2434a7"
+    },
+    "--semi-color-primary-light-default": {
+      "$type": "color",
+      "$value": "#4660d533"
+    },
+    "--semi-color-primary-light-hover": {
+      "$type": "color",
+      "$value": "#667ef14d"
+    }
+  },
+  "brand": {
+    "--semi-color-brand-turquoise": {
+      "$type": "color",
+      "$value": "#19caf7"
+    },
+    "--semi-color-brand-ribbon": {
+      "$type": "color",
+      "$value": "#1455ff"
+    },
+    "--semi-color-brand-cornflower": {
+      "$type": "color",
+      "$value": "#7b6cf7"
+    },
+    "--semi-brand-0": {
+      "$type": "color",
+      "$value": "#0f165f"
+    },
+    "--semi-brand-1": {
+      "$type": "color",
+      "$value": "#192483"
+    },
+    "--semi-brand-2": {
+      "$type": "color",
+      "$value": "#2434a7"
+    },
+    "--semi-brand-3": {
+      "$type": "color",
+      "$value": "#3247ca"
+    },
+    "--semi-brand-4": {
+      "$type": "color",
+      "$value": "#425dee"
+    },
+    "--semi-brand-5": {
+      "$type": "color",
+      "$value": "#667ef1"
+    },
+    "--semi-brand-6": {
+      "$type": "color",
+      "$value": "#8b9ff5"
+    },
+    "--semi-brand-7": {
+      "$type": "color",
+      "$value": "#b0bff8"
+    },
+    "--semi-brand-8": {
+      "$type": "color",
+      "$value": "#d7dffc"
+    },
+    "--semi-brand-9": {
+      "$type": "color",
+      "$value": "#f0f3fd"
+    }
+  },
+  "blue": {
+    "--semi-blue-0": {
+      "$type": "color",
+      "$value": "#14223d"
+    },
+    "--semi-blue-1": {
+      "$type": "color",
+      "$value": "#17284a"
+    },
+    "--semi-blue-2": {
+      "$type": "color",
+      "$value": "#183f8c"
+    },
+    "--semi-blue-3": {
+      "$type": "color",
+      "$value": "#2353b6"
+    },
+    "--semi-blue-4": {
+      "$type": "color",
+      "$value": "#2662d9"
+    },
+    "--semi-blue-5": {
+      "$type": "color",
+      "$value": "#3370eb"
+    },
+    "--semi-blue-6": {
+      "$type": "color",
+      "$value": "#528cff"
+    },
+    "--semi-blue-7": {
+      "$type": "color",
+      "$value": "#75a3ff"
+    },
+    "--semi-blue-8": {
+      "$type": "color",
+      "$value": "#8fb4ff"
+    },
+    "--semi-blue-9": {
+      "$type": "color",
+      "$value": "#bdd2ff"
+    }
+  },
+  "cyan": {
+    "--semi-cyan-0": {
+      "$type": "color",
+      "$value": "#04343d"
+    },
+    "--semi-cyan-1": {
+      "$type": "color",
+      "$value": "#074f5c"
+    },
+    "--semi-cyan-2": {
+      "$type": "color",
+      "$value": "#0a6c7b"
+    },
+    "--semi-cyan-3": {
+      "$type": "color",
+      "$value": "#0e8999"
+    },
+    "--semi-cyan-4": {
+      "$type": "color",
+      "$value": "#13a8b8"
+    },
+    "--semi-cyan-5": {
+      "$type": "color",
+      "$value": "#38bbc6"
+    },
+    "--semi-cyan-6": {
+      "$type": "color",
+      "$value": "#62cdd4"
+    },
+    "--semi-cyan-7": {
+      "$type": "color",
+      "$value": "#91dfe3"
+    },
+    "--semi-cyan-8": {
+      "$type": "color",
+      "$value": "#c6eff1"
+    },
+    "--semi-cyan-9": {
+      "$type": "color",
+      "$value": "#e7f7f8"
+    }
+  },
+  "grey": {
+    "--semi-grey-0": {
+      "$type": "color",
+      "$value": "#1c1f23"
+    },
+    "--semi-grey-1": {
+      "$type": "color",
+      "$value": "#2e3238"
+    },
+    "--semi-grey-2": {
+      "$type": "color",
+      "$value": "#41464c"
+    },
+    "--semi-grey-3": {
+      "$type": "color",
+      "$value": "#555b61"
+    },
+    "--semi-grey-4": {
+      "$type": "color",
+      "$value": "#6b7075"
+    },
+    "--semi-grey-5": {
+      "$type": "color",
+      "$value": "#888d92"
+    },
+    "--semi-grey-6": {
+      "$type": "color",
+      "$value": "#a7abb0"
+    },
+    "--semi-grey-7": {
+      "$type": "color",
+      "$value": "#c6cacd"
+    },
+    "--semi-grey-8": {
+      "$type": "color",
+      "$value": "#e6e8ea"
+    },
+    "--semi-grey-9": {
+      "$type": "color",
+      "$value": "#f9f9f9"
+    }
+  },
+  "lime": {
+    "--semi-lime-0": {
+      "$type": "color",
+      "$value": "#314603"
+    },
+    "--semi-lime-1": {
+      "$type": "color",
+      "$value": "#4b6905"
+    },
+    "--semi-lime-2": {
+      "$type": "color",
+      "$value": "#678d09"
+    },
+    "--semi-lime-3": {
+      "$type": "color",
+      "$value": "#84b00c"
+    },
+    "--semi-lime-4": {
+      "$type": "color",
+      "$value": "#a2d311"
+    },
+    "--semi-lime-5": {
+      "$type": "color",
+      "$value": "#aedc3a"
+    },
+    "--semi-lime-6": {
+      "$type": "color",
+      "$value": "#bde566"
+    },
+    "--semi-lime-7": {
+      "$type": "color",
+      "$value": "#cfed96"
+    },
+    "--semi-lime-8": {
+      "$type": "color",
+      "$value": "#e5f6c9"
+    },
+    "--semi-lime-9": {
+      "$type": "color",
+      "$value": "#f3fbe9"
+    }
+  },
+  "pink": {
+    "--semi-pink-0": {
+      "$type": "color",
+      "$value": "#5c0730"
+    },
+    "--semi-pink-1": {
+      "$type": "color",
+      "$value": "#800e41"
+    },
+    "--semi-pink-2": {
+      "$type": "color",
+      "$value": "#a41751"
+    },
+    "--semi-pink-3": {
+      "$type": "color",
+      "$value": "#c72261"
+    },
+    "--semi-pink-4": {
+      "$type": "color",
+      "$value": "#eb2f71"
+    },
+    "--semi-pink-5": {
+      "$type": "color",
+      "$value": "#ef5686"
+    },
+    "--semi-pink-6": {
+      "$type": "color",
+      "$value": "#f37e9f"
+    },
+    "--semi-pink-7": {
+      "$type": "color",
+      "$value": "#f7a8bc"
+    },
+    "--semi-pink-8": {
+      "$type": "color",
+      "$value": "#fbd3dc"
+    },
+    "--semi-pink-9": {
+      "$type": "color",
+      "$value": "#fdeef1"
+    }
+  },
+  "amber": {
+    "--semi-amber-0": {
+      "$type": "color",
+      "$value": "#512e09"
+    },
+    "--semi-amber-1": {
+      "$type": "color",
+      "$value": "#794b0f"
+    },
+    "--semi-amber-2": {
+      "$type": "color",
+      "$value": "#a16b16"
+    },
+    "--semi-amber-3": {
+      "$type": "color",
+      "$value": "#ca8f1e"
+    },
+    "--semi-amber-4": {
+      "$type": "color",
+      "$value": "#f2b726"
+    },
+    "--semi-amber-5": {
+      "$type": "color",
+      "$value": "#f5ca50"
+    },
+    "--semi-amber-6": {
+      "$type": "color",
+      "$value": "#f7db7a"
+    },
+    "--semi-amber-7": {
+      "$type": "color",
+      "$value": "#faeaa6"
+    },
+    "--semi-amber-8": {
+      "$type": "color",
+      "$value": "#fcf6d2"
+    },
+    "--semi-amber-9": {
+      "$type": "color",
+      "$value": "#fefbed"
+    }
+  },
+  "green": {
+    "--semi-green-0": {
+      "$type": "color",
+      "$value": "#123c19"
+    },
+    "--semi-green-1": {
+      "$type": "color",
+      "$value": "#1c5a25"
+    },
+    "--semi-green-2": {
+      "$type": "color",
+      "$value": "#277731"
+    },
+    "--semi-green-3": {
+      "$type": "color",
+      "$value": "#32953d"
+    },
+    "--semi-green-4": {
+      "$type": "color",
+      "$value": "#3eb349"
+    },
+    "--semi-green-5": {
+      "$type": "color",
+      "$value": "#5dc264"
+    },
+    "--semi-green-6": {
+      "$type": "color",
+      "$value": "#7fd184"
+    },
+    "--semi-green-7": {
+      "$type": "color",
+      "$value": "#a6e1a8"
+    },
+    "--semi-green-8": {
+      "$type": "color",
+      "$value": "#d0f0d1"
+    },
+    "--semi-green-9": {
+      "$type": "color",
+      "$value": "#ecf7ec"
+    }
+  },
+  "indigo": {
+    "--semi-indigo-0": {
+      "$type": "color",
+      "$value": "#171e65"
+    },
+    "--semi-indigo-1": {
+      "$type": "color",
+      "$value": "#20297a"
+    },
+    "--semi-indigo-2": {
+      "$type": "color",
+      "$value": "#29368e"
+    },
+    "--semi-indigo-3": {
+      "$type": "color",
+      "$value": "#3444a3"
+    },
+    "--semi-indigo-4": {
+      "$type": "color",
+      "$value": "#4053b7"
+    },
+    "--semi-indigo-5": {
+      "$type": "color",
+      "$value": "#5f71c5"
+    },
+    "--semi-indigo-6": {
+      "$type": "color",
+      "$value": "#8191d4"
+    },
+    "--semi-indigo-7": {
+      "$type": "color",
+      "$value": "#a7b4e2"
+    },
+    "--semi-indigo-8": {
+      "$type": "color",
+      "$value": "#d1d8f1"
+    },
+    "--semi-indigo-9": {
+      "$type": "color",
+      "$value": "#edeff8"
+    }
+  },
+  "orange": {
+    "--semi-orange-0": {
+      "$type": "color",
+      "$value": "#551f03"
+    },
+    "--semi-orange-1": {
+      "$type": "color",
+      "$value": "#803506"
+    },
+    "--semi-orange-2": {
+      "$type": "color",
+      "$value": "#aa500a"
+    },
+    "--semi-orange-3": {
+      "$type": "color",
+      "$value": "#d56f0f"
+    },
+    "--semi-orange-4": {
+      "$type": "color",
+      "$value": "#ff9214"
+    },
+    "--semi-orange-5": {
+      "$type": "color",
+      "$value": "#ffae43"
+    },
+    "--semi-orange-6": {
+      "$type": "color",
+      "$value": "#ffc772"
+    },
+    "--semi-orange-7": {
+      "$type": "color",
+      "$value": "#ffdda1"
+    },
+    "--semi-orange-8": {
+      "$type": "color",
+      "$value": "#ffefd0"
+    },
+    "--semi-orange-9": {
+      "$type": "color",
+      "$value": "#fff9ed"
+    }
+  },
+  "purple": {
+    "--semi-purple-0": {
+      "$type": "color",
+      "$value": "#4a1061"
+    },
+    "--semi-purple-1": {
+      "$type": "color",
+      "$value": "#5e1776"
+    },
+    "--semi-purple-2": {
+      "$type": "color",
+      "$value": "#731f8a"
+    },
+    "--semi-purple-3": {
+      "$type": "color",
+      "$value": "#89289f"
+    },
+    "--semi-purple-4": {
+      "$type": "color",
+      "$value": "#a033b3"
+    },
+    "--semi-purple-5": {
+      "$type": "color",
+      "$value": "#b553c2"
+    },
+    "--semi-purple-6": {
+      "$type": "color",
+      "$value": "#ca78d1"
+    },
+    "--semi-purple-7": {
+      "$type": "color",
+      "$value": "#dda0e1"
+    },
+    "--semi-purple-8": {
+      "$type": "color",
+      "$value": "#efcef0"
+    },
+    "--semi-purple-9": {
+      "$type": "color",
+      "$value": "#f7ebf7"
+    }
+  },
+  "violet": {
+    "--semi-violet-0": {
+      "$type": "color",
+      "$value": "#401b77"
+    },
+    "--semi-violet-1": {
+      "$type": "color",
+      "$value": "#4c248c"
+    },
+    "--semi-violet-2": {
+      "$type": "color",
+      "$value": "#582ea0"
+    },
+    "--semi-violet-3": {
+      "$type": "color",
+      "$value": "#6439b5"
+    },
+    "--semi-violet-4": {
+      "$type": "color",
+      "$value": "#7246c9"
+    },
+    "--semi-violet-5": {
+      "$type": "color",
+      "$value": "#8865d4"
+    },
+    "--semi-violet-6": {
+      "$type": "color",
+      "$value": "#a288df"
+    },
+    "--semi-violet-7": {
+      "$type": "color",
+      "$value": "#beade9"
+    },
+    "--semi-violet-8": {
+      "$type": "color",
+      "$value": "#ddd4f4"
+    },
+    "--semi-violet-9": {
+      "$type": "color",
+      "$value": "#f1eefa"
+    }
+  },
+  "yellow": {
+    "--semi-yellow-0": {
+      "$type": "color",
+      "$value": "#544903"
+    },
+    "--semi-yellow-1": {
+      "$type": "color",
+      "$value": "#7e6c06"
+    },
+    "--semi-yellow-2": {
+      "$type": "color",
+      "$value": "#a88e0a"
+    },
+    "--semi-yellow-3": {
+      "$type": "color",
+      "$value": "#d2af0f"
+    },
+    "--semi-yellow-4": {
+      "$type": "color",
+      "$value": "#fcce14"
+    },
+    "--semi-yellow-5": {
+      "$type": "color",
+      "$value": "#fdde43"
+    },
+    "--semi-yellow-6": {
+      "$type": "color",
+      "$value": "#fdeb71"
+    },
+    "--semi-yellow-7": {
+      "$type": "color",
+      "$value": "#fef5a0"
+    },
+    "--semi-yellow-8": {
+      "$type": "color",
+      "$value": "#fefbd0"
+    },
+    "--semi-yellow-9": {
+      "$type": "color",
+      "$value": "#fffeec"
+    }
+  },
+  "light-blue": {
+    "--semi-light-blue-0": {
+      "$type": "color",
+      "$value": "#003761"
+    },
+    "--semi-light-blue-1": {
+      "$type": "color",
+      "$value": "#004d85"
+    },
+    "--semi-light-blue-2": {
+      "$type": "color",
+      "$value": "#0366a9"
+    },
+    "--semi-light-blue-3": {
+      "$type": "color",
+      "$value": "#0a81cc"
+    },
+    "--semi-light-blue-4": {
+      "$type": "color",
+      "$value": "#139ff0"
+    },
+    "--semi-light-blue-5": {
+      "$type": "color",
+      "$value": "#40b4f3"
+    },
+    "--semi-light-blue-6": {
+      "$type": "color",
+      "$value": "#6ec8f6"
+    },
+    "--semi-light-blue-7": {
+      "$type": "color",
+      "$value": "#9ddcf9"
+    },
+    "--semi-light-blue-8": {
+      "$type": "color",
+      "$value": "#ceeefc"
+    },
+    "--semi-light-blue-9": {
+      "$type": "color",
+      "$value": "#ebf8fe"
+    }
+  },
+  "red": {
+    "--semi-red-0": {
+      "$type": "color",
+      "$value": "#6c090b"
+    },
+    "--semi-red-1": {
+      "$type": "color",
+      "$value": "#901110"
+    },
+    "--semi-red-2": {
+      "$type": "color",
+      "$value": "#b42019"
+    },
+    "--semi-red-3": {
+      "$type": "color",
+      "$value": "#d73324"
+    },
+    "--semi-red-4": {
+      "$type": "color",
+      "$value": "#fb4932"
+    },
+    "--semi-red-5": {
+      "$type": "color",
+      "$value": "#fc725a"
+    },
+    "--semi-red-6": {
+      "$type": "color",
+      "$value": "#fd9983"
+    },
+    "--semi-red-7": {
+      "$type": "color",
+      "$value": "#fdbeac"
+    },
+    "--semi-red-8": {
+      "$type": "color",
+      "$value": "#fee0d5"
+    },
+    "--semi-red-9": {
+      "$type": "color",
+      "$value": "#fff3ef"
+    }
+  },
+  "cornflower": {
+    "--semi-cornflower-0": {
+      "$type": "color",
+      "$value": "#33276b"
+    },
+    "--semi-cornflower-1": {
+      "$type": "color",
+      "$value": "#45388f"
+    },
+    "--semi-cornflower-2": {
+      "$type": "color",
+      "$value": "#5a4bb3"
+    },
+    "--semi-cornflower-3": {
+      "$type": "color",
+      "$value": "#6f60d6"
+    },
+    "--semi-cornflower-4": {
+      "$type": "color",
+      "$value": "#7b6cf7"
+    },
+    "--semi-cornflower-5": {
+      "$type": "color",
+      "$value": "#9c93fb"
+    },
+    "--semi-cornflower-6": {
+      "$type": "color",
+      "$value": "#b3adfc"
+    },
+    "--semi-cornflower-7": {
+      "$type": "color",
+      "$value": "#cbc8fd"
+    },
+    "--semi-cornflower-8": {
+      "$type": "color",
+      "$value": "#e5e4fe"
+    },
+    "--semi-cornflower-9": {
+      "$type": "color",
+      "$value": "#f7f6ff"
+    }
+  }
+}

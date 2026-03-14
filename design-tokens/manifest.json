@@ -1,0 +1,75 @@
+{
+  "name": "Design Tokens",
+  "collections": {
+    "基础色阶-Dark": {
+      "modes": {
+        "dark": [
+          "基础色阶-Dark.dark.tokens.json"
+        ]
+      }
+    },
+    "基础色阶-Light": {
+      "modes": {
+        "light": [
+          "基础色阶-Light.light.tokens.json"
+        ]
+      }
+    },
+    "Radius": {
+      "modes": {
+        "shadcn radius": [
+          "Radius.shadcn radius.tokens.json"
+        ]
+      }
+    },
+    "Spacing": {
+      "modes": {
+        "宽松（测试勿使用）": [
+          "Spacing.宽松（测试勿使用）.tokens.json"
+        ]
+      }
+    },
+    "Radius(absolute)": {
+      "modes": {
+        "Mode 1": [
+          "Radius(absolute).Mode 1.tokens.json"
+        ]
+      }
+    },
+    "Spacing(absolute 4X)": {
+      "modes": {
+        "Mode 1": [
+          "Spacing(absolute 4X).Mode 1.tokens.json"
+        ]
+      }
+    },
+    "色盘": {
+      "modes": {
+        "light": [
+          "色盘.light.tokens.json"
+        ],
+        "dark": [
+          "色盘.dark.tokens.json"
+        ]
+      }
+    },
+    "": {
+      "modes": {
+        "Mode 1": [
+          ".Mode 1.tokens.json"
+        ]
+      }
+    }
+  },
+  "styles": {
+    "text": [
+      "text.styles.tokens.json"
+    ],
+    "effect": [
+      "effect.styles.tokens.json"
+    ],
+    "color": [
+      "color.styles.tokens.json"
+    ]
+  }
+}
